@@ -35,3 +35,29 @@ The NOT operator, represented by `!` inverts the value of a boolean, true become
 | ---  |  :-:   |
 | `!true`  | `false` |
 | `!false` | `true`|
+
+## Number
+The **Number** datatype represents a numerical value, either an integer (1, -4, 70) or a decimal (3.14, -5.2, 7.6)
+
+Values of type number support the following operations:
+
+### Add, Subtract, Multiply, Divide
+
+The add operator is represented by `+`, subtract by `-`, multiply by `*`, and divide by `\`. Importantly when performing division, all numbers are treated as decimals, and so a decimal value will be returned.
+
+| Expr | Result |
+| ---  |  :-:   |
+| `3 + 4`  | `7` |
+| `1 - 2.5` | `-1.5`|
+| `4 * -3.7` | `-14.8`|
+| `3 / 4` | `0.75`|
+
+### Power, Modulus
+
+The power operator is represented by `^`, [modulus](https://en.wikipedia.org/wiki/Modulo_operation) is represented by `%`
+
+| Expr | Result |
+| ---  |  :-:   |
+| `3 ^ 2` | `9` |
+| `5 % 4` | `1` |
+ 
