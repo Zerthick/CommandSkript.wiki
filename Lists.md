@@ -2,7 +2,7 @@ CommandSkript also supports lists of values. They are declared in the form `<var
 
 The values contained within a list need not be of all the same type and may be duplicates, for example `myMixedList = [1, true, 'hello', 1];`.
 
-To assess an element of a list, the syntax is `<id>[<index>]`, where `index` is the index of the desired element. The first element has an index of 0!
+To access an element of a list, the syntax is `<id>[<index>]`, where `index` is the index of the desired element. The first element has an index of 0!
 
 Ex:
 ```
