@@ -72,4 +72,23 @@ The equal operator is represented by `==`, not equal by `!=`, less than by `<`, 
 | `7 > 10` | `false`|
 | `2 <= 2` | `true` |
 | `5 >= 9` | `false` |
+
+# String
+The **String** datatype represents a sequence of characters, it is enclosed within single-quotes `'`, for example `'Hello'` or `'$%@@$% This is a String -=-3412'`.
+
+Values of type string support the following operations:
+
+## Concatenation
+Two strings may be combined together via the concatenation `+` operator
+
+| Expr | Result |
+| ---  |  :-:   |
+| `'Hello' + 'World'` | `'HelloWorld'`|
+
+## Multiplication
+A string may be duplicated and concatenated with itself by using the multiplication `*` operator
+
+| Expr | Result |
+| ---  |  :-:   |
+| `'Hello'` * 3 | `'HelloHelloHello'`|
  
