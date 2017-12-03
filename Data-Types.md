@@ -60,4 +60,17 @@ The power operator is represented by `^`, [modulus](https://en.wikipedia.org/wik
 | ---  |  :-:   |
 | `3 ^ 2` | `9` |
 | `5 % 4` | `1` |
+
+### Equal, Not Equal, Less Than, Greater Than, Less Than or Equal, Greater Than or Equal
+
+The equal operator is represented by ==`, not equal by `!=`, less than by `<`, and greater than by `>`, less than or equal by `<=`, and greater than or equal by `>=`. Importantly all of these operators return a value of type boolean.
+
+| Expr | Result |
+| ---  |  :-:   |
+| `3 == 2` | `false`|
+| `3 != 2` | `true` |
+| `4 < 5`  | `true` |
+| `7 > 10` | `false`|
+| `2 <= 2` | `true` |
+| `5 >= 9` | `false` |
  
