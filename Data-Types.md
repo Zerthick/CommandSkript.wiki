@@ -26,3 +26,12 @@ The OR operator, represented by `||` returns true if either the left-hand or rig
 | `true \|\| false` | `true`|
 | `false \|\| true` | `true`|
 | `false \|\| false` | `false`|
+
+
+### NOT
+The NOT operator, represented by `!` inverts the value of a boolean, true becomes false and false becomes true:
+
+| Expr | Result |
+| ---  |  :-:   |
+| `!true`  | `false` |
+| `!false` | `true`|
