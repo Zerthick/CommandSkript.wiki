@@ -79,11 +79,12 @@ The **String** datatype represents a sequence of characters, it is enclosed with
 Values of type string support the following operations:
 
 ## Concatenation
-Two strings may be combined together via the concatenation `+` operator
+Two strings may be combined together via the concatenation `+` operator, if the value to be concatenated is not a string, it will be converted to such to perform the operation 
 
 | Expr | Result |
 | ---  |  :-:   |
 | `'Hello' + 'World'` | `'HelloWorld'`|
+| `'Hello' + 5` | `'Hello5'`|
 
 ## Multiplication
 A string may be duplicated and concatenated with itself by using the multiplication `*` operator
