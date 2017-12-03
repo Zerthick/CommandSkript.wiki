@@ -1,0 +1,1 @@
+*Next:* [Variables](https://github.com/Zerthick/CommandSkript/wiki/Variables)
