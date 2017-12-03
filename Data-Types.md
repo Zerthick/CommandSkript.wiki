@@ -1,12 +1,11 @@
-# Data Types
 Command skript has 3 basic data types
 
-## Boolean
+# Boolean
 The **Boolean** datatype represents the result of a *Boolean Expression*, i.e. either *true* or *false*
 
 Values of type boolean support three operations:
 
-### AND
+## AND
 The AND operator, represented by `&&` returns true if both the left-hand and right-hand side are true, false otherwise:
 
 | Expr | Result |
@@ -17,7 +16,7 @@ The AND operator, represented by `&&` returns true if both the left-hand and rig
 | `false && false` | `false`|
 
 
-### OR
+## OR
 The OR operator, represented by `||` returns true if either the left-hand or right-hand side are true, false otherwise:
 
 | Expr | Result |
@@ -28,7 +27,7 @@ The OR operator, represented by `||` returns true if either the left-hand or rig
 | `false \|\| false` | `false`|
 
 
-### NOT
+## NOT
 The NOT operator, represented by `!` inverts the value of a boolean, true becomes false and false becomes true:
 
 | Expr | Result |
@@ -36,12 +35,12 @@ The NOT operator, represented by `!` inverts the value of a boolean, true become
 | `!true`  | `false` |
 | `!false` | `true`|
 
-## Number
+# Number
 The **Number** datatype represents a numerical value, either an integer (1, -4, 70) or a decimal (3.14, -5.2, 7.6)
 
 Values of type number support the following operations:
 
-### Add, Subtract, Multiply, Divide
+## Add, Subtract, Multiply, Divide
 
 The add operator is represented by `+`, subtract by `-`, multiply by `*`, and divide by `\`. Importantly when performing division, all numbers are treated as decimals, and so a decimal value will be returned.
 
@@ -52,7 +51,7 @@ The add operator is represented by `+`, subtract by `-`, multiply by `*`, and di
 | `4 * -3.7` | `-14.8`|
 | `3 / 4` | `0.75`|
 
-### Power, Modulus
+## Power, Modulus
 
 The power operator is represented by `^`, [modulus](https://en.wikipedia.org/wiki/Modulo_operation) is represented by `%`
 
@@ -61,7 +60,7 @@ The power operator is represented by `^`, [modulus](https://en.wikipedia.org/wik
 | `3 ^ 2` | `9` |
 | `5 % 4` | `1` |
 
-### Equal, Not Equal, Less Than, Greater Than, Less Than or Equal, Greater Than or Equal
+## Equal, Not Equal, Less Than, Greater Than, Less Than or Equal, Greater Than or Equal
 
 The equal operator is represented by ==`, not equal by `!=`, less than by `<`, and greater than by `>`, less than or equal by `<=`, and greater than or equal by `>=`. Importantly all of these operators return a value of type boolean.
 
