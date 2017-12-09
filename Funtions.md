@@ -1,5 +1,9 @@
 Command Skript also comes with several built-in functions to facilitate easier command automation.  Current supported functions are:
 
+|Function                                                                          | Description                                                                                 |                        
+|----------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|
+|[print](https://github.com/Zerthick/CommandSkript/wiki/Funtions#print)(expression)| Prints the value of an expression to the console via the executing plugin's provided logger |
+
 # Print
 `print(expression)`
 
