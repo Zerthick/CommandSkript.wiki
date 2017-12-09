@@ -84,3 +84,30 @@ Checks if the executor of the skript has a permssion
 `string` - The permission to check
 ### Returns:
 A boolean value representing if the skript executor has the provided permission
+
+***
+
+# Player
+`player()`
+
+Checks if the executor of the skript is a player
+### Returns:
+A boolean value representing if the skript executor is a player
+
+***
+
+# Ex
+`ex(string...)`
+
+Executes the provided series of commands with the skript executor as the source
+### Parameters:
+`string` - The series of commands to execute
+
+***
+
+# Qx
+`qx(string...)`
+
+Executes the provided series of commands with the console as the source
+### Parameters:
+`string` - The series of commands to execute
