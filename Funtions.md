@@ -37,7 +37,9 @@ The number of elements in the provided list
 Returns a random decimal value between two numbers
 ### Parameters:
 `lower` - The lower inclusive bound with which to generate a number
+
 `upper` - The upper inclusive bound with which to generate a number
+
 ### Returns:
 A random decimal value between the lower and upper bound inclusive
 
