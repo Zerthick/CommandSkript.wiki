@@ -45,3 +45,31 @@ end
 ```
 
 Here the expression `a < 5` evaluates to `false` and so `a` gets assigned a value of 6.
+
+# If-Else-IF
+Finally, you can chain these statements together into an if-else-if ladder in the form of:
+
+```
+if <expression1> do
+    <true1 code>
+else if <expression2> do
+    <true2 code>
+else do
+    <false code>
+end
+```
+For example
+
+```
+a = 5;
+
+if a < 5 do
+    a = 7;
+else if a >= 5 && a <= 7 do
+    a = 6;
+else do 
+    a = 5;
+end
+```
+
+Here the expression `a >= 5 && a <= 7` evaluates to `true` and so `a` gets assigned a value of 6.
