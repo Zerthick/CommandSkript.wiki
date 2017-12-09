@@ -122,3 +122,19 @@ end
 ```
 
 Here the loop will execute 3 times and `sum` will have a final value of 1 + 2 + 3 or 6.
+
+# Scope
+When entering do-end blocks of code, Command Skript utilizes static scoping. What this means is that variables declared outside the block are visible within the block, but variables declared within the block are not visible outside the block.  For example, consider the following snippet of code: 
+
+```
+a = 4;
+
+if a < 5 do
+    a = 7; // We can access a even though it was declared outside of this block
+    b = 4;
+end
+
+c = a + b; // Error! b is not visible outside of its block 
+```
+
+Here we can access the outside variable `a` from within the block, but we cannot access `b` from outside the block.
