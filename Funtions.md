@@ -1,10 +1,20 @@
 Command Skript also comes with several built-in functions to facilitate easier command automation.  Current supported functions are:
 
-|Function                                                                          | Description                                                                                 |                        
-|----------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|
-|[print](https://github.com/Zerthick/CommandSkript/wiki/Funtions#print)(expression)| Prints the value of an expression to the console via the executing plugin's provided logger |
+|Function                                                                           | Description                                                                                 |                        
+|-----------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|
+|[print](https://github.com/Zerthick/CommandSkript/wiki/Funtions#print)(expression) | Prints the value of an expression to the console via the executing plugin's provided logger |
+|[size](https://github.com/Zerthick/CommandSkript/wiki/Funtions#size)(string)       | Returns the number of characters in a given string                                          |
+|[size](https://github.com/Zerthick/CommandSkript/wiki/Funtions#size-1)(list)       | Returns the number of elements in a given list                                              |
+|[rand](https://github.com/Zerthick/CommandSkript/wiki/Funtions#rand)(lower, upper) | Returns a random decimal value between two numbers                                          |
+|[round](https://github.com/Zerthick/CommandSkript/wiki/Funtions#round)(number)     | Rounds a decimal value to the nearest whole number                                          |
+|[floor](https://github.com/Zerthick/CommandSkript/wiki/Funtions#floor)(number)     | Rounds a decimal value down to the nearest whole number                                     |
+|[ceil](https://github.com/Zerthick/CommandSkript/wiki/Funtions#ceil)(number)       | Rounds a decimal value up to the nearest whole number                                       |
+|[check](https://github.com/Zerthick/CommandSkript/wiki/Funtions#check)(string)     | Checks if the executor of the skript has a permission                                       |
+|[player](https://github.com/Zerthick/CommandSkript/wiki/Funtions#player)()         | Checks if the executor of the skript is a player                                            |
+|[ex](https://github.com/Zerthick/CommandSkript/wiki/Funtions#ex)(string...)        | Executes the provided series of commands with the skript executor as the source             |
+|[qx](https://github.com/Zerthick/CommandSkript/wiki/Funtions#qx)(string...)        | Executes the provided series of commands with the console as the source                     |
 
-# Print
+# print
 `print(expression)`
 
 Prints the value of an expression to the console via the executing plugin's provided logger
@@ -13,7 +23,7 @@ Prints the value of an expression to the console via the executing plugin's prov
 
 ***
 
-# Size
+# size
 `size(string)`
 
 Returns the number of characters in a given string
@@ -24,7 +34,7 @@ The number of characters in the provided string
 
 ***
 
-# Size
+# size
 `size(list)`
 
 Returns the number of elements in a given list
@@ -35,7 +45,7 @@ The number of elements in the provided list
 
 ***
 
-# Rand
+# rand
 `rand(lower, upper)`
 
 Returns a random decimal value between two numbers
@@ -49,7 +59,7 @@ A random decimal value between the lower and upper bound inclusive
 
 ***
 
-# Round
+# round
 `round(number)`
 
 Rounds a decimal value to the nearest whole number
@@ -60,7 +70,7 @@ The provided number rounded to the nearest whole number
 
 ***
 
-# Floor
+# floor
 `floor(number)`
 
 Rounds a decimal value down to the nearest whole number
@@ -71,7 +81,7 @@ The provided number rounded down to the nearest whole number
 
 ***
 
-# Ceil
+# ceil
 `ceil(number)`
 
 Rounds a decimal value up to the nearest whole number
@@ -82,10 +92,10 @@ The provided number rounded up to the nearest whole number
 
 ***
 
-# Check
+# check
 `check(string)`
 
-Checks if the executor of the skript has a permssion
+Checks if the executor of the skript has a permission
 ### Parameters:
 `string` - The permission to check
 ### Returns:
@@ -93,7 +103,7 @@ A boolean value representing if the skript executor has the provided permission
 
 ***
 
-# Player
+# player
 `player()`
 
 Checks if the executor of the skript is a player
@@ -102,7 +112,7 @@ A boolean value representing if the skript executor is a player
 
 ***
 
-# Ex
+# ex
 `ex(string...)`
 
 Executes the provided series of commands with the skript executor as the source
@@ -111,7 +121,7 @@ Executes the provided series of commands with the skript executor as the source
 
 ***
 
-# Qx
+# qx
 `qx(string...)`
 
 Executes the provided series of commands with the console as the source
