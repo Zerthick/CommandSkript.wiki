@@ -1,4 +1,4 @@
-Command skript has 3 basic data types
+CommandSkript has 3 basic data types
 
 # Boolean
 The **Boolean** datatype represents the result of a *Boolean Expression*, i.e. either *true* or *false*
