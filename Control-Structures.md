@@ -1,7 +1,7 @@
-Command skript supports the following basic control structures:
+CommandSkript supports the following basic control structures:
 
 # Conditional Statements
-Command skript allows you to control the execution of statements based on conditional expressions.
+CommandSkript allows you to control the execution of statements based on conditional expressions.
 
 ## If 
 The most basic way to do this is through the if statement. An if statement is in the following form:
@@ -25,7 +25,7 @@ end
 Here the expression `a < 5` evaluates to `true` and so `a` gets assigned a value of 7.
 
 ## If-Else
-Command skript also supports conditional branching in the from of an if-else statement. An if-else statement is in the following form:
+CommandSkript also supports conditional branching in the from of an if-else statement. An if-else statement is in the following form:
 
 ```
 if <expression> do
@@ -78,7 +78,7 @@ end
 Here the expression `a >= 5 && a <= 7` evaluates to `true` and so `a` gets assigned a value of 6.
 Ladders may include an unlimited number of intermediate else-if statements, but at most one terminating else statement.
 # Loops
-Command skript allows you specify repeating a block of code in the form of loops.
+CommandSkript allows you specify repeating a block of code in the form of loops.
 
 ## While
 The most basic loop is the while loop. It has a form of:
@@ -103,7 +103,7 @@ end
 Here the loop will execute 3 times and so `a` will have a final value of `'hellohellohello'`, this is equivalent to doing `a * 3`.
 
 ## For
-Command Skript also includes a for loop in the form of:
+CommandSkript also includes a for loop in the form of:
 
 ```
 for <var> = <init> to <final> do
@@ -124,7 +124,7 @@ end
 Here the loop will execute 3 times and `sum` will have a final value of 1 + 2 + 3 or 6.
 
 # Scope
-When entering do-end blocks of code, Command Skript utilizes static scoping. What this means is that variables declared outside the block are visible within the block, but variables declared within the block are not visible outside the block.  For example, consider the following snippet of code: 
+When entering do-end blocks of code, CommandSkript utilizes static scoping. What this means is that variables declared outside the block are visible within the block, but variables declared within the block are not visible outside the block.  For example, consider the following snippet of code: 
 
 ```
 a = 4;
