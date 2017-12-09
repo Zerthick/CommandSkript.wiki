@@ -1,4 +1,4 @@
-Command Skript also comes with several built-in functions to facilitate easier command automation.  Current supported functions are:
+CommandSkript also comes with several built-in functions to facilitate easier command automation.  Current supported functions are:
 
 |Function                                                                           | Description                                                                                 |                        
 |-----------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|
