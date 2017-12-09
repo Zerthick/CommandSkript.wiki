@@ -73,3 +73,14 @@ Rounds a decimal value up to the nearest whole number
 `number` - The number to round up
 ### Returns:
 The provided number rounded up to the nearest whole number
+
+***
+
+# Check
+`check(string)`
+
+Checks if the executor of the skript has a permssion
+### Parameters:
+`string` - The permission to check
+### Returns:
+A boolean value representing if the skript executor has the provided permission
