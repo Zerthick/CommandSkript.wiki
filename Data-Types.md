@@ -91,5 +91,5 @@ A string may be duplicated and concatenated with itself by using the multiplicat
 
 | Expr | Result |
 | ---  |  :-:   |
-| `'Hello'` * 3 | `'HelloHelloHello'`|
+| `'Hello' * 3` | `'HelloHelloHello'`|
  
