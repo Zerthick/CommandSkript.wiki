@@ -13,4 +13,4 @@
 * [Functions](https://github.com/Zerthick/CommandSkript/wiki/Funtions)
 
 # Examples
-* Coming Soon!
+* [Server Say Hello](https://github.com/Zerthick/CommandSkript/wiki/Sever-Say-Hello)
