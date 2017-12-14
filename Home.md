@@ -15,4 +15,4 @@ Welcome to the CommandSkript wiki! Here you will find tutorials and examples of 
 * [Functions](https://github.com/Zerthick/CommandSkript/wiki/Funtions)
 
 # Examples
-* Coming Soon!
+* [Server Say Hello](https://github.com/Zerthick/CommandSkript/wiki/Sever-Say-Hello)
