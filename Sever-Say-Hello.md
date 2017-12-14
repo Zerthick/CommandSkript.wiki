@@ -2,12 +2,14 @@ Below is an example skript that causes the server to say hello to a player 5 tim
 
 ```
 /*
-    Example skript to say hello
+    Example skript to have the server say hello to a player
+    5 times using the qx function call
 */
 
 if player() do // Check to see if the executor of the skript is a player 
     for a = 1 to 5 do
-        qx('msg ${_PLAYER_NAME} Hello');  // We want the server to run the command so we us qx instead of ex
+        // We want the server to run the command so we us qx instead of ex
+        qx('msg ${_PLAYER_NAME} Hello');
     end
 end
 ```
