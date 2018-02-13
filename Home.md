@@ -12,7 +12,7 @@ Welcome to the CommandSkript wiki! Here you will find tutorials and examples of 
 ## Advanced
 * [Control Structures](https://github.com/Zerthick/CommandSkript/wiki/Control-Structures)
 * [String Interpolation](https://github.com/Zerthick/CommandSkript/wiki/String-Interpolation)
-* [Functions](https://github.com/Zerthick/CommandSkript/wiki/Funtions)
+* [Functions](https://github.com/Zerthick/CommandSkript/wiki/Built-In-Functions)
 
 # Examples
 * [Server Say Hello](https://github.com/Zerthick/CommandSkript/wiki/Sever-Say-Hello)
