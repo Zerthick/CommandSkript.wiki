@@ -2,17 +2,17 @@ CommandSkript also comes with several built-in functions to facilitate easier co
 
 |Function                                                                           | Description                                                                                 |                        
 |-----------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|
-|[print](https://github.com/Zerthick/CommandSkript/wiki/Funtions#print)(expression) | Prints the value of an expression to the console via the executing plugin's provided logger |
-|[size](https://github.com/Zerthick/CommandSkript/wiki/Funtions#size)(string)       | Returns the number of characters in a given string                                          |
-|[size](https://github.com/Zerthick/CommandSkript/wiki/Funtions#size-1)(list)       | Returns the number of elements in a given list                                              |
-|[rand](https://github.com/Zerthick/CommandSkript/wiki/Funtions#rand)(lower, upper) | Returns a random decimal value between two numbers                                          |
-|[round](https://github.com/Zerthick/CommandSkript/wiki/Funtions#round)(number)     | Rounds a decimal value to the nearest whole number                                          |
-|[floor](https://github.com/Zerthick/CommandSkript/wiki/Funtions#floor)(number)     | Rounds a decimal value down to the nearest whole number                                     |
-|[ceil](https://github.com/Zerthick/CommandSkript/wiki/Funtions#ceil)(number)       | Rounds a decimal value up to the nearest whole number                                       |
-|[check](https://github.com/Zerthick/CommandSkript/wiki/Funtions#check)(string)     | Checks if the executor of the skript has a permission                                       |
-|[player](https://github.com/Zerthick/CommandSkript/wiki/Funtions#player)()         | Checks if the executor of the skript is a player                                            |
-|[ex](https://github.com/Zerthick/CommandSkript/wiki/Funtions#ex)(string...)        | Executes the provided series of commands with the skript executor as the source             |
-|[qx](https://github.com/Zerthick/CommandSkript/wiki/Funtions#qx)(string...)        | Executes the provided series of commands with the console as the source                     |
+|[print](https://github.com/Zerthick/CommandSkript/wiki/Built-In-Functions#print)(expression) | Prints the value of an expression to the console via the executing plugin's provided logger |
+|[size](https://github.com/Zerthick/CommandSkript/wiki/Built-In-Functions#size)(string)       | Returns the number of characters in a given string                                          |
+|[size](https://github.com/Zerthick/CommandSkript/wiki/Built-In-Functions#size-1)(list)       | Returns the number of elements in a given list                                              |
+|[rand](https://github.com/Zerthick/CommandSkript/wiki/Built-In-Functions#rand)(lower, upper) | Returns a random decimal value between two numbers                                          |
+|[round](https://github.com/Zerthick/CommandSkript/wiki/Built-In-Functions#round)(number)     | Rounds a decimal value to the nearest whole number                                          |
+|[floor](https://github.com/Zerthick/CommandSkript/wiki/Built-In-Functions#floor)(number)     | Rounds a decimal value down to the nearest whole number                                     |
+|[ceil](https://github.com/Zerthick/CommandSkript/wiki/Built-In-Functions#ceil)(number)       | Rounds a decimal value up to the nearest whole number                                       |
+|[check](https://github.com/Zerthick/CommandSkript/wiki/Built-In-Functions#check)(string)     | Checks if the executor of the skript has a permission                                       |
+|[player](https://github.com/Zerthick/CommandSkript/wiki/Built-In-Functions#player)()         | Checks if the executor of the skript is a player                                            |
+|[ex](https://github.com/Zerthick/CommandSkript/wiki/Built-In-Functions#ex)(string...)        | Executes the provided series of commands with the skript executor as the source             |
+|[qx](https://github.com/Zerthick/CommandSkript/wiki/Built-In-Functions#qx)(string...)        | Executes the provided series of commands with the console as the source                     |
 
 # print
 `print(expression)`
