@@ -10,7 +10,7 @@
 ## Advanced
 * [Control Structures](https://github.com/Zerthick/CommandSkript/wiki/Control-Structures)
 * [String Interpolation](https://github.com/Zerthick/CommandSkript/wiki/String-Interpolation)
-* [Built-In Functions](https://github.com/Zerthick/CommandSkript/wiki/Funtions)
+* [Built-In Functions](https://github.com/Zerthick/CommandSkript/wiki/Built-In-Functions)
 
 # Examples
 * [Server Say Hello](https://github.com/Zerthick/CommandSkript/wiki/Sever-Say-Hello)
